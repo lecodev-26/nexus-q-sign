@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/lecodev-26/nexus-q-sign/actions/workflows/build.yml"><img alt="CI" src="https://github.com/lecodev-26/nexus-q-sign/actions/workflows/build.yml/badge.svg"></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-0.1.0--dev-111111">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.1.0-111111">
   <img alt="Rust" src="https://img.shields.io/badge/backend-Rust-000000?logo=rust">
   <img alt="Tauri 2" src="https://img.shields.io/badge/desktop-Tauri%202-24C8DB?logo=tauri">
   <img alt="Svelte 5" src="https://img.shields.io/badge/frontend-Svelte%205-FF3E00?logo=svelte">
@@ -18,7 +18,7 @@
 
 NEXUS-Q Sign is an independent desktop application for creating and verifying detached digital signatures. It is built with **Rust, Tauri 2, Svelte 5, TypeScript and Vite**. The original document remains untouched; a signature is stored in a separate `.nqsig` sidecar file.
 
-> **Development status:** version 0.1.0 is an early development milestone. Cross-platform packaging, end-to-end validation and an independent security review are not yet complete. Do not treat this repository as a production-ready or legally qualified signing product.
+> **Status:** version 0.1.0 is the current public release, with installers for Windows, macOS and Linux. It has not received an independent security review and is not a legally qualified signing product; do not treat it as production-ready for high-value documents.
 
 ![NEXUS-Q Sign — generated banner](assets/nexus-q-sign-banner.svg)
 
