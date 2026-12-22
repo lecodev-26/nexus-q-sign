@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/nexus-q-sign-horizontal.png" alt="NEXUS-Q Sign" width="360">
+  <img src="assets/nexus-q-sign-logo.png" alt="NEXUS-Q Sign" width="180">
 </p>
 
 <p align="center">
