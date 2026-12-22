@@ -20,7 +20,7 @@ NEXUS-Q Sign is an independent desktop application for creating and verifying de
 
 > **Status:** version 0.1.0 is the current public release, with installers for Windows, macOS and Linux. It has not received an independent security review and is not a legally qualified signing product; do not treat it as production-ready for high-value documents.
 
-![NEXUS-Q Sign — generated banner](assets/nexus-q-sign-banner.svg)
+![NEXUS-Q Sign — generated banner](assets/nexus-q-sign-banner.png)
 
 ## Highlights
 
